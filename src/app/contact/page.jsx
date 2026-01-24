@@ -73,8 +73,8 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-16 items-center">
           
           {/* LEFT: CONTACT FORM */}
-          <h1 id="contact">
-          <form
+          
+          <form id="contact"
             onSubmit={handleSubmit}
             className="space-y-5 sm:space-y-6"
           >
@@ -121,7 +121,6 @@ export default function ContactPage() {
               and Terms of Service apply.
             </p>
           </form>
-          </h1>
 
           {/* RIGHT: TEXT CONTENT */}
           <div>
