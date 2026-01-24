@@ -40,7 +40,7 @@ export default function Footer() {
         <div className="flex flex-col space-y-3">
           <h3 className="text-lg font-semibold mb-3">Contact</h3>
           <p className="text-gray-400 text-sm sm:text-base">Tel: +44 7436 385838</p>
-          <p className="text-gray-400 text-sm sm:text-base">hotmail: AziangloIsaac@hotmai.com</p>
+          <p className="text-gray-400 text-sm sm:text-base">hotmail: AziangloIsaac@hotmail.com</p>
           <p className="text-gray-400 text-sm sm:text-base">
             Address: London , United Kingdom
           </p>

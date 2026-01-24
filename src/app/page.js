@@ -34,7 +34,7 @@ export default function page() {
           </h1>
 
           <p
-            className={`text-white text-base sm:text-xl md:text-2xl w-full sm:w-200 mt-5 transition-all duration-1000 ease-out ${
+            className={`text-white text-base sm:text-xl md:text-2xl px-2 w-full sm:w-200 mt-5 transition-all duration-1000 ease-out ${
               showText ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >

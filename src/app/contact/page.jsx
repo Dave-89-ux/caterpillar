@@ -55,12 +55,12 @@ export default function ContactPage() {
         </p>
 
         <p className="text-white text-sm sm:text-xl md:text-2xl pl-5 sm:pl-10">
-          Email:
+          Hotmail: AziangloIsaac@hotmail.com
         </p>
 
         <div className="pl-5 sm:pl-10 mt-5">
           <button className="border border-white px-4 py-2 rounded-md text-white cursor-pointer">
-            <a href="">Get in Touch</a>
+            <a href="contact">Get in Touch</a>
           </button>
         </div>
       </nav>
@@ -73,6 +73,7 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-16 items-center">
           
           {/* LEFT: CONTACT FORM */}
+          <h1 id="contact">
           <form
             onSubmit={handleSubmit}
             className="space-y-5 sm:space-y-6"
@@ -120,6 +121,7 @@ export default function ContactPage() {
               and Terms of Service apply.
             </p>
           </form>
+          </h1>
 
           {/* RIGHT: TEXT CONTENT */}
           <div>
